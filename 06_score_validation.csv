@@ -1,0 +1,9 @@
+evaluation_period,risk_score,observations,future_delinquencies,next_month_delinquency_pct,lift_vs_baseline
+Development (Feb-Sep),0,6143,90,1.47,0.25
+Development (Feb-Sep),1,2091,219,10.47,1.75
+Development (Feb-Sep),2,490,151,30.82,5.16
+Development (Feb-Sep),3,111,68,61.26,10.25
+Holdout (Oct-Nov),0,2376,32,1.35,0.23
+Holdout (Oct-Nov),1,884,84,9.5,1.6
+Holdout (Oct-Nov),2,190,63,33.16,5.59
+Holdout (Oct-Nov),3,42,28,66.67,11.25

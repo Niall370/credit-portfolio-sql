@@ -1,0 +1,7 @@
+evaluation_period,threshold,observations,tp,fp,fn,tn,alert_rate_pct,precision_pct,recall_pct,baseline_event_rate_pct,lift
+Development (Feb-Sep),1,8835,438,2254,90,6053,30.47,16.27,82.95,5.98,2.72
+Development (Feb-Sep),2,8835,219,382,309,7925,6.8,36.44,41.48,5.98,6.1
+Development (Feb-Sep),3,8835,68,43,460,8264,1.26,61.26,12.88,5.98,10.25
+Holdout (Oct-Nov),1,3492,175,941,32,2344,31.96,15.68,84.54,5.93,2.65
+Holdout (Oct-Nov),2,3492,91,141,116,3144,6.64,39.22,43.96,5.93,6.62
+Holdout (Oct-Nov),3,3492,28,14,179,3271,1.2,66.67,13.53,5.93,11.25

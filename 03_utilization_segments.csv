@@ -1,0 +1,5 @@
+utilization_band,accounts,outstanding_gbp,delinquent_accounts,delinquency_rate_pct
+1: Below 30%,524,404107.34,23,4.39
+2: 30-49.99%,565,971931.54,33,5.84
+3: 50-74.99%,627,1654614.62,77,12.28
+4: 75% and above,284,1116555.27,128,45.07

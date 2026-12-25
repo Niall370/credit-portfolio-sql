@@ -1,0 +1,7 @@
+check_name,failures
+foreign_key_violations,0
+snapshots_before_opening,0
+missing_monthly_snapshots,0
+balance_over_credit_limit,0
+invalid_payment_dpd_combination,0
+invalid_evaluation_row,0

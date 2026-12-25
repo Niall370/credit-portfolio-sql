@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.building.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+.vscode/
+.DS_Store

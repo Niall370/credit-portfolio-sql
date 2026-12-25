@@ -1,0 +1,5 @@
+evaluation_period,rule,observations,alerts,tp,future_events,alert_rate_pct,precision_pct,recall_pct,lift
+Development (Feb-Sep),Payment shortfall only,8835,869,396,528,9.84,45.57,75.0,7.63
+Development (Feb-Sep),Three-signal score >= 2,8835,601,219,528,6.8,36.44,41.48,6.1
+Holdout (Oct-Nov),Payment shortfall only,3492,356,160,207,10.19,44.94,77.29,7.58
+Holdout (Oct-Nov),Three-signal score >= 2,3492,232,91,207,6.64,39.22,43.96,6.62

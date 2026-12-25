@@ -1,0 +1,17 @@
+starting_state,ending_state,transitions,roll_rate_pct
+0: Current,0: Current,5457,87.44
+0: Current,1: 1-29 DPD,686,10.99
+0: Current,2: 30-59 DPD,98,1.57
+0: Current,3: 60+ DPD,0,0.0
+1: 1-29 DPD,0: Current,371,53.15
+1: 1-29 DPD,1: 1-29 DPD,0,0.0
+1: 1-29 DPD,2: 30-59 DPD,327,46.85
+1: 1-29 DPD,3: 60+ DPD,0,0.0
+2: 30-59 DPD,0: Current,163,39.47
+2: 30-59 DPD,1: 1-29 DPD,0,0.0
+2: 30-59 DPD,2: 30-59 DPD,0,0.0
+2: 30-59 DPD,3: 60+ DPD,250,60.53
+3: 60+ DPD,0: Current,192,37.57
+3: 60+ DPD,1: 1-29 DPD,0,0.0
+3: 60+ DPD,2: 30-59 DPD,0,0.0
+3: 60+ DPD,3: 60+ DPD,319,62.43
